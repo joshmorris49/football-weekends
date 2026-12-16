@@ -1,4 +1,8 @@
 python 3.12.16
-cfb 2026: 942 games (902 final) in 54s
-nfl 2026: 272 games (208 final) in 7s
+  retry 1 after HTTP Error 502: Bad Gateway
+  retry 2 after HTTP Error 502: Bad Gateway
+  retry 3 after HTTP Error 502: Bad Gateway
+  skip cfb 2026 week 1 group 12: HTTP Error 502: Bad Gateway
+cfb 2026: 939 games (900 final) in 96s
+nfl 2026: 272 games (208 final) in 10s
 wrote /home/runner/work/football-weekends/football-weekends/data/games.json (856 KB)
