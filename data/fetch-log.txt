@@ -1,4 +1,4 @@
 python 3.12.16
-cfb 2026: 946 games (927 final) in 41s
-nfl 2026: 272 games (230 final) in 6s
+cfb 2026: 946 games (927 final) in 58s
+nfl 2026: 272 games (239 final) in 8s
 wrote /home/runner/work/football-weekends/football-weekends/data/games.json (856 KB)
